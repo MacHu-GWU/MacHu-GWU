@@ -38,13 +38,13 @@
 [boto_session_manager](https://github.com/aws-samples/boto-session-manager-project) and [s3pathlib](https://github.com/aws-samples/s3pathlib-project) started as my official AWS sample SDKs and are used by thousands of engineers.
 
 <!-- BEGIN pypi-downloads -->
-- [uszipcode](https://github.com/MacHu-GWU/uszipcode-project): [![](https://img.shields.io/badge/downloads-467k%2Fmonth-blue)](https://pypistats.org/packages/uszipcode)
-- [pathlib_mate](https://github.com/MacHu-GWU/pathlib_mate-project): [![](https://img.shields.io/badge/downloads-1.1M%2Fmonth-blue)](https://pypistats.org/packages/pathlib-mate)
-- [sqlalchemy_mate](https://github.com/MacHu-GWU/sqlalchemy_mate-project): [![](https://img.shields.io/badge/downloads-414k%2Fmonth-blue)](https://pypistats.org/packages/sqlalchemy-mate)
-- [s3pathlib](https://github.com/MacHu-GWU/s3pathlib-project): [![](https://img.shields.io/badge/downloads-630k%2Fmonth-blue)](https://pypistats.org/packages/s3pathlib)
-- [boto_session_manager](https://github.com/MacHu-GWU/boto_session_manager-project): [![](https://img.shields.io/badge/downloads-619k%2Fmonth-blue)](https://pypistats.org/packages/boto-session-manager)
-- [iterproxy](https://github.com/MacHu-GWU/iterproxy-project): [![](https://img.shields.io/badge/downloads-609k%2Fmonth-blue)](https://pypistats.org/packages/iterproxy)
-- [func_args](https://github.com/MacHu-GWU/func_args-project): [![](https://img.shields.io/badge/downloads-631k%2Fmonth-blue)](https://pypistats.org/packages/func-args)
+- [uszipcode](https://github.com/MacHu-GWU/uszipcode-project): [![](https://img.shields.io/badge/downloads-462k%2Fmonth-blue)](https://pypistats.org/packages/uszipcode)
+- [pathlib_mate](https://github.com/MacHu-GWU/pathlib_mate-project): [![](https://img.shields.io/badge/downloads-1.0M%2Fmonth-blue)](https://pypistats.org/packages/pathlib-mate)
+- [sqlalchemy_mate](https://github.com/MacHu-GWU/sqlalchemy_mate-project): [![](https://img.shields.io/badge/downloads-425k%2Fmonth-blue)](https://pypistats.org/packages/sqlalchemy-mate)
+- [s3pathlib](https://github.com/MacHu-GWU/s3pathlib-project): [![](https://img.shields.io/badge/downloads-601k%2Fmonth-blue)](https://pypistats.org/packages/s3pathlib)
+- [boto_session_manager](https://github.com/MacHu-GWU/boto_session_manager-project): [![](https://img.shields.io/badge/downloads-585k%2Fmonth-blue)](https://pypistats.org/packages/boto-session-manager)
+- [iterproxy](https://github.com/MacHu-GWU/iterproxy-project): [![](https://img.shields.io/badge/downloads-580k%2Fmonth-blue)](https://pypistats.org/packages/iterproxy)
+- [func_args](https://github.com/MacHu-GWU/func_args-project): [![](https://img.shields.io/badge/downloads-599k%2Fmonth-blue)](https://pypistats.org/packages/func-args)
 <!-- END pypi-downloads -->
 
 [See all 200+ packages on PyPI →](https://pypi.org/user/machugwu/)
